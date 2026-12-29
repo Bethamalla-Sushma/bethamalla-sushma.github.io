@@ -1,0 +1,50 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="653" height="732" viewBox="0 0 653 732">
+<title>Three-unit floor plan – portfolio tracing</title>
+<rect width="653" height="732" fill="white"/>
+<defs>
+<pattern id="stairs" width="8.3" height="80" patternUnits="userSpaceOnUse"><path d="M5 0V80" stroke="black" stroke-width="1.5"/></pattern>
+<g id="lower">
+<path d="M145 365V675H195V626H202V668H256V633H224V626H256V551H263V561H320V569H263V648H343V384H350V655H263V675H256M145 365H324V369H263V475H253V468H256V369H152V468H233V475H224V496H217V475H152V519H263V527H152V633M256 527V530M195 633H152M343 361V384"/>
+<path d="M233 472a21 21 0 0 1 21-21v21M221 496a20 20 0 0 0-20 20h20M260 550a20 20 0 0 1-20-20h20M320 565a20 20 0 0 0 20 20v-20M224 630a20 20 0 0 1-20 20v-20M324 365a18 18 0 0 0 18 18v-18"/>
+<path stroke="#00baff" fill="white" d="M145 393h7v50h-7zM145 487h7v20h-7zM145 551h7v50h-7zM278 648h50v7h-50zM236 668h20v7h-20zM145 633h25v4h25v38h-50z"/>
+<path stroke="#00baff" d="M149 393v50m0 44v20m0 44v50M278 652h50M145 637h25v4h25"/>
+</g>
+<g id="labels" text-anchor="middle" font-family="Arial" font-size="7">
+<text y="410">BEDROOM 02<tspan x="0" dy="8">10'6" × 10'0"</tspan></text>
+<text y="581">BEDROOM 01<tspan x="0" dy="8">10'6" × 10'0"</tspan></text>
+<text x="-17" y="498">C.TOILET<tspan x="-17" dy="8">6'6" × 4'6"</tspan></text>
+<text x="30" y="653">A.TOILET<tspan x="30" dy="8">5'6" × 3'6"</tspan></text>
+<text x="-40" y="653">VER<tspan x="-40" dy="8">5'0" × 3'6"</tspan></text>
+</g>
+</defs>
+<g stroke="black" stroke-width="1.5" fill="none">
+<path d="M145 365V91H518V278H548V365H369V361H540V285H323V288H315V278H393V238H385V231H433V238H431V278H511V238H456V231H511V122H392V199H350V191H385V122H326V198H318V122H278V191H294V198H278V238H269V231H271V122H152V231H247V238H152V361H315V309H323V365M145 115H518M393 278H424V238H393M518 115H98V675H145"/>
+<path d="M247 234a20 20 0 0 1 20-20v20M294 195a20 20 0 0 1 20-20v20M349 195a20 20 0 0 0-20-20v20M388 199a30 30 0 0 1 30 30h-30M456 234a20 20 0 0 1-20 20v-20M320 309a20 20 0 0 1-20-20h20"/>
+<path fill="url(#stairs)" d="M412 285h99v76h-99zM412 321h99"/>
+<use href="#lower"/><use href="#lower" transform="translate(693 0) scale(-1 1)"/>
+<path stroke="#00baff" fill="white" d="M187 115h50v7h-50zM297 115h20v7h-20zM330 115h50v7h-50zM426 115h50v7h-50zM145 151h7v50h-7zM145 275h7v50h-7zM511 151h7v50h-7zM511 248h7v20h-7zM540 296h8v50h-8zM518 137h30v79h-30z"/>
+<path stroke="#00baff" d="M187 119h50M297 119h20M330 119h50M426 119h50M149 151v50m0 74v50M515 151v50m0 47v20M544 296v50"/>
+</g>
+<g font-family="Arial" font-size="7" text-anchor="middle">
+<text x="320" y="67" font-size="14">PLOT SIZE 40'0" × 54'0" = 2160 sft</text>
+<text x="331" y="94">40'</text><text x="98" y="397">54'</text>
+<text x="224" y="199">BEDROOM 01<tspan x="224" dy="8">12'0" × 11'0"</tspan></text>
+<text x="298" y="153">C.TOILET<tspan x="298" dy="8">4'0" × 7'0"</tspan></text>
+<text x="365" y="157">KITCHEN<tspan x="365" dy="8">6'0" × 7'0"</tspan></text>
+<text x="460" y="174">BEDROOM 2<tspan x="460" dy="8">12'0" × 11'0"</tspan></text>
+<text x="533" y="175">VER<tspan x="533" dy="8">3'0" × 8'0"</tspan></text>
+<text x="474" y="264">A.TOILET<tspan x="474" dy="8">8'0" × 4'0"</tspan></text>
+<text transform="translate(408 260) rotate(90)">CABINET</text>
+<text x="246" y="319">LIVING/DINING<tspan x="246" dy="8">16'6" × 12'6"</tspan></text>
+<text x="320" y="300">UNIT 01</text><text x="333" y="368">UNIT<tspan x="333" dy="7">02</tspan></text><text x="359" y="368">UNIT<tspan x="359" dy="7">03</tspan></text>
+<use href="#labels" x="206"/><use href="#labels" x="488" y="0" visibility="hidden"/>
+<text x="490" y="406">BEDROOM 02<tspan x="490" dy="8">10'6" × 10'0"</tspan></text>
+<text x="498" y="594">BEDROOM 01<tspan x="498" dy="8">10'6" × 10'0"</tspan></text>
+<text x="518" y="503">C.TOILET<tspan x="518" dy="8">6'6" × 4'6"</tspan></text>
+<text x="458" y="651">A.TOILET<tspan x="458" dy="8">5'6" × 3'6"</tspan></text>
+<text x="524" y="653">VER<tspan x="524" dy="8">5'0" × 3'6"</tspan></text>
+<text x="310" y="463">LIVING/DINING<tspan x="310" dy="8">19'6" × 8'0"</tspan></text>
+<text x="394" y="477">LIVING/DINING<tspan x="394" dy="8">19'6" × 8'0"</tspan></text>
+<text x="311" y="619">KITCHEN<tspan x="311" dy="8">8'0" × 8'0"</tspan></text>
+<text x="400" y="612">KITCHEN<tspan x="400" dy="8">8'0" × 8'0"</tspan></text>
+</g></svg>
